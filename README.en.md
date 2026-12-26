@@ -1,4 +1,4 @@
-<div align="center">
+<p align="center">
   <sub>
     <a href="README.md">简体中文</a> ·
     <strong>English</strong> ·
@@ -7,7 +7,7 @@
     <a href="README.de.md">Deutsch</a> ·
     <a href="README.ja.md">日本語</a>
   </sub>
-</div>
+</p>
 
 <div align="center">
   <img src="assets/icon.png" width="88" alt="MarkNote">
