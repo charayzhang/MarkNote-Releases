@@ -1,0 +1,33 @@
+﻿name: 功能建议 / Feature request
+description: 想要的新功能或体验改进
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎提出想法！简记坚持本地优先、无账号、无客户端统计；请尽量说明使用场景。
+        Ideas are welcome! MarkNote stays local-first, account-free and telemetry-free; please describe your use case.
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决什么问题 / What problem would this solve
+      placeholder: 例如：写作时需要在多个文档之间快速对比
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的做法 / Proposed solution
+      placeholder: 你希望它怎么工作？
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 考虑过的替代方案 / Alternatives considered
+      placeholder: 其它软件怎么做的，或者你现在的临时办法
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: 范围 / Scope
+      options:
+        - label: 这个建议不需要账号、云同步或上传文档 / This idea does not require accounts, cloud sync or uploads
+          required: false
