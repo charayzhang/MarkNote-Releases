@@ -1,4 +1,15 @@
 <div align="center">
+  <sub>
+    <strong>简体中文</strong> ·
+    <a href="README.en.md">English</a> ·
+    <a href="README.es.md">Español</a> ·
+    <a href="README.fr.md">Français</a> ·
+    <a href="README.de.md">Deutsch</a> ·
+    <a href="README.ja.md">日本語</a>
+  </sub>
+</div>
+
+<div align="center">
   <img src="assets/icon.png" width="88" alt="简记 MarkNote">
   <h1>简记 · MarkNote</h1>
   <p>安静、本地优先的 Markdown 编辑器 · Windows 10 / 11 (x64)</p>
